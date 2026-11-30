@@ -1,0 +1,12 @@
+<svg id="Grupo_46" data-name="Grupo 46" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="56.515" height="45" viewBox="0 0 56.515 45">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectángulo_40" data-name="Rectángulo 40" width="56.515" height="45" fill="#f7f7f7"/>
+    </clipPath>
+  </defs>
+  <g id="Grupo_46-2" data-name="Grupo 46" clip-path="url(#clip-path)">
+    <path id="Trazado_49" data-name="Trazado 49" d="M55.7,16.8H52.8V14a.9.9,0,0,0-.9-.9H46.2a.9.9,0,0,0-.9.9v2.8H43.4V4.6a.9.9,0,0,0-.9-.9h-.9V.9a.9.9,0,0,0-.9-.9H35a.9.9,0,0,0-.9.9V3.7H32.2V.9a.9.9,0,0,0-.9-.9H25.6a.9.9,0,0,0-.9.9V3.7H22.8V.9a.9.9,0,0,0-.9-.9H16.2a.9.9,0,0,0-.9.9V3.7h-.9a.9.9,0,0,0-.9.9V17.8a.9.9,0,0,0,.9.9h8.5V30H20.8V27.2a.9.9,0,0,0-.9-.9H14.2a.9.9,0,0,0-.9.9V30H11.4V27.2a.9.9,0,0,0-.9-.9H4.7a.9.9,0,0,0-.9.9V30H.9a.9.9,0,0,0-.9.9V44.1a.9.9,0,0,0,.9.9H42.4a.9.9,0,0,0,.9-.9V31.9H55.6a.9.9,0,0,0,.9-.9V17.8a.846.846,0,0,0-.8-1M5.7,28.2H9.5V30H5.7Zm5.6,15.1H1.9V31.9h9.4ZM47.2,15H51v1.9H47.2ZM35.8,1.7h3.8V3.6H35.8Zm-9.4,0h3.8V3.6H26.4ZM17,1.7h3.8V3.6H17ZM15.1,5.5H41.5V16.8H15.1Zm0,22.7h3.8V30H15.1ZM41.5,43.3H13.2V31.9H41.5V43.3M54.7,30H24.5V18.7H54.7Z" fill="#f7f7f7"/>
+    <path id="Trazado_50" data-name="Trazado 50" d="M17.9,9.3h0a.9.9,0,0,1,.9.9V14A.9.9,0,0,1,17,14V10.2a.9.9,0,0,1,.9-.9" fill="#f7f7f7"/>
+    <path id="Trazado_51" data-name="Trazado 51" d="M52.8,22.5h0a.9.9,0,0,1,.9.9v3.8a.9.9,0,1,1-1.8,0V23.4a.9.9,0,0,1,.9-.9" fill="#f7f7f7"/>
+  </g>
+</svg>

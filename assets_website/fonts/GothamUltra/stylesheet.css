@@ -1,0 +1,9 @@
+@font-face {
+    font-family: 'GothamUltra';
+    src: url('Gotham-ultra.ttf');
+    src: local('GothamUltra'), local('GothamUltra'),        
+        url('Gotham-ultra.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
