@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us - Cornerstone Church</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="contact">
+
+  <section class="hero short" style="background-image:url('assets/img/CSC_Cover-turn.jpg')">
+    <div class="container center">
+      <span class="eyebrow" style="color:var(--gold)">We&rsquo;d love to hear from you</span>
+      <h1>Contact Us</h1>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container split" style="align-items:start">
+      <div>
+        <h3>Cornerstone Office</h3>
+        <p>Monday&ndash;Thursday | 8:30A&ndash;4:30P<br>2211 E Pecos Rd, Suite 2<br>Chandler, AZ 85225</p>
+        <h3>Give Us a Call</h3>
+        <p><a href="tel:4807268000">480.726.8000</a></p>
+        <h3>Connect Online</h3>
+        <p><a href="mailto:info@cornerstoneaz.com">info@cornerstoneaz.com</a></p>
+        <div class="times-card" style="margin-top:30px">
+          <span class="eyebrow">Join Us</span>
+          <h3>There&rsquo;s a Place for You</h3>
+          <dl>
+            <dt>Saturdays</dt><dd>4:00 PM</dd>
+            <dt>Sundays</dt><dd>9:00 AM &middot; 10:35 AM &middot; 12:10 PM</dd>
+          </dl>
+          <p class="small">1595 S Alma School Road, Chandler, AZ 85286</p>
+        </div>
+      </div>
+      <form id="contact-form" class="times-card">
+        <h3>Send Us a Message</h3>
+        <div class="field"><label for="topic">Topic</label>
+          <select id="topic" required>
+            <option value="">Select a topic</option>
+            <option>Men</option><option>Women</option><option>Marriage</option><option>Kids</option><option>Youth</option><option>Young Adults</option><option>Singles</option><option>Care / Counseling</option><option>Special Needs</option><option>Serve</option><option>Giving</option><option>Benevolence</option><option>Prayer</option>
+          </select></div>
+        <div class="field"><label for="name">Name</label><input id="name" required></div>
+        <div class="field"><label for="email">Email</label><input id="email" type="email" required></div>
+        <div class="field"><label for="phone">Phone</label><input id="phone" type="tel"></div>
+        <div class="field"><label for="msg">Message</label><textarea id="msg" rows="5" required></textarea></div>
+        <button class="btn" type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <script src="assets/js/site.js"></script>
+</body>
+</html>
