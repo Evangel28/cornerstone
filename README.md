@@ -2,19 +2,22 @@
 
 A static clone of [cornerstoneaz.com](https://cornerstoneaz.com), ready for GitHub Pages.
 
-Each page is a standalone HTML file with its CSS and JavaScript inline. There is no build step. Images live in `assets/img/`.
+The whole site is one file, `index.html`, with all styles, scripts and images (as embedded data) inside it. There is no build step and nothing else to upload.
 
-| Page | File |
+Each page is a section of that file. The part of the address after `#` picks which one shows, so the back button and bookmarks work:
+
+| Page | Link |
 | --- | --- |
-| Home | `index.html` |
-| I'm New / Times & Location | `iam-new.html` |
-| About / Beliefs / Leadership | `about.html` |
-| Adults | `adults.html` |
-| Kids | `kids.html` |
-| Give | `give.html` |
-| Contact | `contact.html` |
-| Watch Live | `live.html` |
-| Not found | `404.html` |
+| Home | `#/` |
+| I'm New / Times & Location | `#/iam-new` |
+| About / Beliefs / Leadership | `#/about` |
+| Adults | `#/adults` |
+| Kids | `#/kids` |
+| Give | `#/give` |
+| Contact | `#/contact` |
+| Watch Live | `#/live` |
+
+Links to a spot within a page add the spot's name, e.g. `#/about/team` or `#/iam-new/times`.
 
 ## Preview locally
 
@@ -35,6 +38,8 @@ python3 -m http.server 8000   # then visit http://localhost:8000
 
 ## Editing notes
 
-The header, footer and styles are copied into every page. A change to the menu or the colors must be made in all nine HTML files (a find-and-replace across `*.html` works).
+Each page lives in a `<main class="page" data-route="...">` block in `index.html`. To add a page, copy one of those blocks, give it a new `data-route` and `data-title`, and link to it with `href="#/<route>"`.
+
+Photos are embedded as `--img-*` variables at the top of the `<style>` block. To swap one, replace its `data:image/jpeg;base64,...` value (or point it at an image URL).
 
 The contact form doesn't send anything yet. Connect it to a form service such as Formspree to receive messages.
