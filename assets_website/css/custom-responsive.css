@@ -18,7 +18,7 @@
     header.mobile-navigation .tab-menu>li:nth-child(3){text-align: right;}
     header.mobile-navigation .tab-menu>li:nth-child(3) a{margin-right: -4px;}
     header.mobile-navigation .tab-menu>li.active-tab a{
-        border-bottom: 2px solid #fd7250;
+        border-bottom: 2px solid #509bfd;
         margin-bottom: -1px;
     }
     header.mobile-navigation .tab-menu>li{
@@ -98,7 +98,7 @@
         left: 0;
         width: 0px;
         height: 3px;
-        background-color: #fd7250;
+        background-color: #509bfd;
         z-index: 1;
         bottom: 0;
         opacity: 0;

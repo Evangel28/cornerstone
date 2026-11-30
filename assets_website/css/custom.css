@@ -37,7 +37,7 @@
 }
 
 .modal-strip {
-    background-color: #FD7250;
+    background-color: #509bfd;
     bottom: 0;
     color: #fff;
     left: 0;
@@ -285,7 +285,7 @@ a.hiperlinks+a.hiperlinks {
 }
 
 .hiperlinks.gold {
-    border-bottom: 1px solid #E4A730 !important;
+    border-bottom: 1px solid #307ee4 !important;
     display: inline-block;
 }
 
@@ -423,18 +423,18 @@ ul.lqd-custom-menu.reset-ul a,
 }
 
 body .btn {
-    background: #FD7250;
-    border-color: #FD7250
+    background: #509bfd;
+    border-color: #509bfd
 }
 
 body .btn-bordered.color-secondary.active,
 body .btn-bordered.color-secondary:hover {
-    background: #FD7250 !important;
-    border-color: #FD7250 !important
+    background: #509bfd !important;
+    border-color: #509bfd !important
 }
 
 body .btn-bordered.color-secondary {
-    border-color: #FD7250;
+    border-color: #509bfd;
     background: transparent;
     color: #fff;
 }
@@ -530,7 +530,7 @@ p {
     font-weight: 500;
     text-transform: uppercase;
     letter-spacing: 0.3em;
-    color: #bb9857;
+    color: #5782bb;
 }
 
 .scroll-down {
@@ -948,15 +948,15 @@ body .custom_footer input[type=email].ld_sf_text {
 }
 
 .orange {
-    color: #FD7250 !important
+    color: #509bfd !important
 }
 
 body span.btn-icon.font-size-21 {
-    background-color: #FD7250 !important;
+    background-color: #509bfd !important;
 }
 
 body .btn-icon-circle.btn-icon-ripple .btn-icon:before {
-    border: 1px solid #FD7250;
+    border: 1px solid #509bfd;
 }
 
 .h2footer {
@@ -974,7 +974,7 @@ body .btn-icon-circle.btn-icon-ripple .btn-icon:before {
 }
 
 .pulsehover {
-    color: #FD7250 !important
+    color: #509bfd !important
 }
 
 .pulsehover:hover,
@@ -1001,7 +1001,7 @@ body .btn-icon-circle.btn-icon-ripple .btn-icon:before {
 }
 
 .archive-nav>li>a:hover {
-    color: #e8c100 !important;
+    color: #0065e8 !important;
 }
 
 a.tblack {
@@ -1070,7 +1070,7 @@ body {
 .bgOrange:before {
     content: "";
     transform: translate(-100%, 0%);
-    background: #f74525;
+    background: #2580f7;
     width: 100%;
     height: 100vh;
     position: absolute;
@@ -1093,7 +1093,7 @@ body {
 }
 
 .col-md-offset-7 .fa-play {
-    background: #fd7151;
+    background: #519cfd;
     width: 60px;
     height: 60px;
     text-align: center;
@@ -1294,25 +1294,25 @@ a.btn.white:hover {
 }
 
 .bgOrange.men:before {
-    background-color: #674109
+    background-color: #093267
 }
 
 .bg-gradient-primary-35p.men {
-    background: -webkit-gradient(linear, left top, right top, from(#674109), color-stop(35%, #674109), color-stop(35%, transparent));
-    background: linear-gradient(to right, #674109 0%, #674109 35%, transparent 35%);
+    background: -webkit-gradient(linear, left top, right top, from(#093267), color-stop(35%, #093267), color-stop(35%, transparent));
+    background: linear-gradient(to right, #093267 0%, #093267 35%, transparent 35%);
 }
 
 .bg-secondary.men {
-    background-color: #674109 !important
+    background-color: #093267 !important
 }
 
 .brown {
-    color: #AD6E10 !important
+    color: #1054ad !important
 }
 
 .man_play .btn-icon-solid .btn-icon {
     border: none;
-    background-color: #AD6E10 !important;
+    background-color: #1054ad !important;
     color: #fff;
 }
 
@@ -1321,24 +1321,24 @@ a.btn.white:hover {
 }
 
 .bg-secondary.women {
-    background-color: #E4A730 !important
+    background-color: #307ee4 !important
 }
 
 .bg-gradient-primary-35p.men {
-    background: -webkit-gradient(linear, left top, right top, from(#E4A730), color-stop(35%, #E4A730), color-stop(35%, transparent));
-    background: linear-gradient(to right, #E4A730 0%, #E4A730 35%, transparent 35%);
+    background: -webkit-gradient(linear, left top, right top, from(#307ee4), color-stop(35%, #307ee4), color-stop(35%, transparent));
+    background: linear-gradient(to right, #307ee4 0%, #307ee4 35%, transparent 35%);
 }
 
 .iconbox-filled-hover.women:before {
-    background: #E4A730 !important;
+    background: #307ee4 !important;
 }
 
 .gold {
-    color: #E4A730 !important
+    color: #307ee4 !important
 }
 
 body .man_play .btn-icon-circle.btn-icon-ripple .btn-icon:before {
-    border: 1px solid #AD6E10;
+    border: 1px solid #1054ad;
 }
 
 form.women input {
@@ -1461,11 +1461,11 @@ body .black {
 /*blue*/
 
 .btn-underlined.color-secondary {
-    color: #FD7250
+    color: #509bfd
 }
 
 .btn-underlined.color-secondary:before {
-    background-color: #FD7250;
+    background-color: #509bfd;
 }
 
 
@@ -2044,11 +2044,11 @@ textarea {
 }
 
 .lqd-custom-menu li.is-active a {
-    color: #FD7250 !important
+    color: #509bfd !important
 }
 
 .bg-secondary {
-    background: #FD7250 !important;
+    background: #509bfd !important;
 }
 
 .one-ib-circ-icn span:before {
@@ -2057,7 +2057,7 @@ textarea {
 }
 
 .text-hover-primary:hover {
-    color: #FD7250!important;
+    color: #509bfd!important;
 }
 
 
@@ -2120,7 +2120,7 @@ textarea {
 .bgOrange:before {
     content: "";
     transform: translate(-100%, 0%);
-    background: #f74525;
+    background: #2580f7;
     width: 100%;
     height: 100vh;
     position: absolute;
@@ -2339,7 +2339,7 @@ tr:nth-child(even) {
 /* pares */
 
 table.calendar th {
-    color: #f74426 !important;
+    color: #2681f7 !important;
 }
 
 .black-table table tbody th,
@@ -2736,12 +2736,12 @@ body .threeButtons li a:hover path {
 
 .tabsLd .col-md-4 div.cred::before {
     background: rgba(130, 101, 101, 0.8);
-    background: linear-gradient( -135deg, rgba(204, 77, 77, 0.8), rgba(130, 101, 101, 0.8));
+    background: linear-gradient( -135deg, rgba(77, 132, 204, 0.8), rgba(130, 101, 101, 0.8));
 }
 
 .tabsLd .col-md-4 div.cinst::before {
     background: rgba(34, 122, 173, 0.8);
-    background: linear-gradient( -135deg, rgba(156, 49, 160, 0.8), rgba(34, 122, 173, 0.8));
+    background: linear-gradient( -135deg, rgba(49, 64, 160, 0.8), rgba(34, 122, 173, 0.8));
 }
 
 .tabsLd .col-md-4 div.cblue::before {
@@ -2864,7 +2864,7 @@ body .lqd-parallax-images-4 .liquid-img-group-container:last-child .liquid-img-g
 }
 
 .gdr_visit:hover {
-    background: #FD7250 !important;
+    background: #509bfd !important;
     color: #fff !important;
 }
 
@@ -2872,7 +2872,7 @@ body .lqd-parallax-images-4 .liquid-img-group-container:last-child .liquid-img-g
     flex: 0 0 !important;
     margin-top: 29px;
     background: transparent !important;
-    border: 2px solid #FD7250 !important;
+    border: 2px solid #509bfd !important;
     text-align: center !important;
     display: block !important;
     width: 61px;
@@ -2885,7 +2885,7 @@ body .lqd-parallax-images-4 .liquid-img-group-container:last-child .liquid-img-g
 }
 
 .campus_event_link:hover>div {
-    border-color: #FD7250 !important;
+    border-color: #509bfd !important;
 }
 
 .m0,
@@ -2928,9 +2928,9 @@ ul.sm li {
 ul.sm li a {
     line-height: 1.3;
     display: block;
-    background: #e3a731;
+    background: #317ee3;
     padding: 10px;
-    border: 1px solid #e3a731;
+    border: 1px solid #317ee3;
     width: 60px;
     height: 60px;
     border-radius: 100px
@@ -2942,7 +2942,7 @@ ul.sm li a:hover {
 }
 
 ul.sm li a:hover i {
-    color: #e3a731;
+    color: #317ee3;
 }
 
 ul.sm li a i {
@@ -2952,9 +2952,9 @@ ul.sm li a i {
 ul.sm.original li a {
     line-height: 1.3;
     display: block;
-    background: #FD7250;
+    background: #509bfd;
     padding: 10px;
-    border: 1px solid #FD7250;
+    border: 1px solid #509bfd;
     width: 60px;
     height: 60px;
     border-radius: 100px
@@ -2966,7 +2966,7 @@ ul.sm.original li a:hover {
 }
 
 ul.sm.original li a:hover i {
-    color: #FD7250;
+    color: #509bfd;
 }
 
 .infinity.slider .slide {
@@ -3145,7 +3145,7 @@ table.calendar thead th {
 /* pares */
 
 .mogh table.calendar th {
-    color: #f74426;
+    color: #2681f7;
 }
 
 .pointer {
@@ -3211,7 +3211,7 @@ section.padding-top200 {
     left: 0;
     width: 0px;
     height: 3px;
-    background-color: #fd7250;
+    background-color: #509bfd;
     z-index: 1;
     bottom: 0;
     opacity: 0;
@@ -3298,7 +3298,7 @@ html body #beliefs .accordion-light.accordion-body-underlined .accordion-item {
         color: rgb(19, 35, 55);
     }
     80% {
-        color: rgb(228, 92, 74);
+        color: rgb(74, 141, 228);
     }
     100% {
         color: rgb(120, 131, 112);
@@ -3315,7 +3315,7 @@ html body #beliefs .accordion-light.accordion-body-underlined .accordion-item {
         background-color: rgb(19, 35, 55);
     }
     30% {
-        background-color: rgb(228, 92, 74);
+        background-color: rgb(74, 141, 228);
     }
     60% {
         background-color: rgb(120, 131, 112);
@@ -3486,11 +3486,11 @@ button.close {
 }
 
 .bg-hover-white:hover {
-    border: 2px solid #FD7250 !important;
+    border: 2px solid #509bfd !important;
 }
 
 body a.bg-hover-white {
-    border: 2px solid #FD7250 !important;
+    border: 2px solid #509bfd !important;
 }
 
 .social-icon.social-icon-md a.smIcon:hover i {
@@ -3507,7 +3507,7 @@ body a.bg-hover-white {
 
 .tab-the-campus li:hover,
 .tab-the-campus li.active {
-    border-color: #FD7250;
+    border-color: #509bfd;
 }
 
 .tab-the-campus li a {
@@ -3604,13 +3604,13 @@ body a.bg-hover-white {
 
 @keyframes ythcamp {
     0% {
-        background-color: #40E07D;
+        background-color: #40b0e0;
     }
     50% {
         background-color: #2BB3EC;
     }
     100% {
-        background-color: #ECB12B;
+        background-color: #2b7fec;
     }
 }
 
@@ -3627,15 +3627,15 @@ body a.bg-hover-white {
 }
 .summercamp-css .boxG .ftop{
     display: flex;
-    border: 1px solid #00AAA3;
+    border: 1px solid #0077aa;
 }
 .summercamp-css .boxG .ftop h3{
-    color:#45E77F;
+    color:#45b6e7;
     margin:0;
 }
 .summercamp-css .boxG .ftop >img{
     width: 38%;
-    border-right: 1px solid #00AAA3;
+    border-right: 1px solid #0077aa;
     object-fit: cover;
 }
 .summercamp-css .boxG .ftop ul{
@@ -3660,9 +3660,9 @@ body a.bg-hover-white {
     padding: 30px 40px;
     align-items: flex-start;
     justify-content: space-between;
-    border-left: 1px solid #00AAA3;
-    border-right: 1px solid #00AAA3;
-    border-bottom: 1px solid #00AAA3;
+    border-left: 1px solid #0077aa;
+    border-right: 1px solid #0077aa;
+    border-bottom: 1px solid #0077aa;
 }
 .summercamp-css .boxG  .fbottom p{
     margin-right: 30px;
@@ -3675,7 +3675,7 @@ body a.bg-hover-white {
 
 }
 .summercamp-css a.mailto{
-    color:#00AAA3;
+    color:#0077aa;
 }
 .summercamp-css a.mailto:hover{
     color:#181b31 !important;
@@ -3691,7 +3691,7 @@ body a.bg-hover-white {
     text-transform: uppercase;
 }
 .summercamp-css .tab-menu li.active-tab a{
-    background: #45E77F !important;
+    background: #45b6e7 !important;
 }
 
 .summercamp-css .tab-menu li a{
@@ -3725,7 +3725,7 @@ margin-bottom: 20px !important;
     border: 2px solid white;
 }
 .summercamp-css .css-summercamp-css {
-    background: linear-gradient(270deg, #00aaa3, #45e77f);
+    background: linear-gradient(270deg, #0077aa, #45b6e7);
     background-size: 400% 400%;
 
     -webkit-animation: AnimationName 5s ease infinite;

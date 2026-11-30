@@ -351,7 +351,7 @@
     body .pre-footer .mailchimpF input {
         width: 77%;
     }
-    body .pre-footer .mailchimpF button {float: right;background:#FD7250;border:none;color: white;padding:3px 20px !important;}
+    body .pre-footer .mailchimpF button {float: right;background:#509bfd;border:none;color: white;padding:3px 20px !important;}
     .pre-footer .mailchimpF {
         width: 80%;
         overflow: inherit;
@@ -417,7 +417,7 @@
     header.mobile-navigation .tab-menu>li:nth-child(3){text-align: right;}
     header.mobile-navigation .tab-menu>li:nth-child(3) a{margin-right: -4px;}
     header.mobile-navigation .tab-menu>li.active-tab a{
-    	border-bottom: 2px solid #fd7250;
+    	border-bottom: 2px solid #509bfd;
     	margin-bottom: -1px;
     }
     header.mobile-navigation .tab-menu>li{
@@ -498,7 +498,7 @@
         left: 0;
         width: 0px;
         height: 3px;
-        background-color: #fd7250;
+        background-color: #509bfd;
         z-index: 1;
         bottom: 0;
         opacity: 0;
