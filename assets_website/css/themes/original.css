@@ -6,15 +6,15 @@
 }
 
 :root {
-  --color-primary: #509bfd;
-  --color-secondary: #509bfd;
-  --color-tertiary: #1d37e1;
+  --color-primary: #FD7250;
+  --color-secondary: #FD7250;
+  --color-tertiary: #ac1de1;
   --color-gradient-start: #4762ff;
-  --color-gradient-stop: #79b3ff;
+  --color-gradient-stop: #ff798e;
   --color-gradient-start-secondary: #0bccee;
-  --color-gradient-stop-secondary: #1d37e1;
-  --color-gradient-start-tertiary: #83b9ff;
-  --color-gradient-stop-tertiary: #a5ccff;
+  --color-gradient-stop-secondary: #ac1de1;
+  --color-gradient-start-tertiary: #ffba83;
+  --color-gradient-stop-tertiary: #ffa5cd;
 }
 
 body {
