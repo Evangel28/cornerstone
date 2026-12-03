@@ -1478,6 +1478,42 @@
             margin: 0;
         }
 
+        .fall-scroll-btn {
+            position: absolute;
+            left: 50%;
+            bottom: 40px;
+            z-index: 3;
+            width: 56px;
+            height: 56px;
+            margin-left: -28px;
+            border: 2px solid rgba(255, 255, 255, 0.85);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff !important;
+            font-size: 30px;
+            line-height: 1;
+            transition: background 0.3s, color 0.3s, border-color 0.3s;
+            animation: fall-scroll-bounce 2s infinite;
+        }
+
+        .fall-scroll-btn:hover,
+        .fall-scroll-btn:focus {
+            background: #fd7250;
+            border-color: #fd7250;
+        }
+
+        @keyframes fall-scroll-bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-10px); }
+            60% { transform: translateY(-5px); }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .fall-scroll-btn { animation: none; }
+        }
+
         .fall-btn {
             display: inline-block;
             background: #fd7250;
@@ -1731,6 +1767,21 @@
 </div>
 
 <script>
+    document.addEventListener("click", function(e) {
+        var btn = e.target.closest(".fall-scroll-btn");
+        if (!btn) return;
+        var target = document.getElementById("find-your-place");
+        if (!target) return;
+        e.preventDefault();
+        var header = document.querySelector(".main-header");
+        var offset = header ? header.offsetHeight : 0;
+        var top = target.getBoundingClientRect().top + window.pageYOffset - offset;
+        var smooth = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        window.scrollTo({ top: top, behavior: smooth ? "smooth" : "auto" });
+    });
+</script>
+
+<script>
     setTimeout(function() {
 
         var range = 200;
@@ -1793,9 +1844,12 @@
 
                 </div><!-- /.row -->
             </div><!-- /.container -->
+            <a class="fall-scroll-btn" href="#find-your-place" aria-label="Scroll to Get Connected section">
+                <i class="fa fa-angle-down" aria-hidden="true"></i>
+            </a>
         </section>
 
-        <section class="fall-belong">
+        <section id="find-your-place" class="fall-belong">
             <div class="container">
                 <div class="row d-flex align-items-center">
                     <div class="col-md-4 text-center">
