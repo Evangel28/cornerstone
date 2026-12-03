@@ -1498,6 +1498,15 @@
             animation: fall-scroll-bounce 2s infinite;
         }
 
+        /* The title box covers the banner at z-index 999; let clicks reach the arrow. */
+        .fall-hero .vertical-align-hero {
+            pointer-events: none;
+        }
+
+        .fall-hero .vertical-align-hero * {
+            pointer-events: auto;
+        }
+
         .fall-scroll-btn:hover,
         .fall-scroll-btn:focus {
             background: #fd7250;
