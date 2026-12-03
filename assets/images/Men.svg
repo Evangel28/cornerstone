@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 145.41 35.6">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fafafa;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g>
+      <path class="cls-1" d="M54.52,35.6h-9.15V11.19l-14.8,24.41h-6.61L9.15,11.19v24.41H0V0h12.36l14.9,25.12L42.16,0h12.36v35.6Z"/>
+      <path class="cls-1" d="M67.74,7.27v7.22h28.48v6.61h-28.48v7.22h28.48v7.27h-37.63V0h37.63v7.27h-28.48Z"/>
+      <path class="cls-1" d="M145.41,0v35.6h-12.46l-24.26-26.7v26.7h-9.15V0h12.41l24.31,26.75V0h9.15Z"/>
+    </g>
+  </g>
+</svg>

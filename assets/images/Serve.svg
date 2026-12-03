@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 164 44.3">
+  <!-- Generator: Adobe Illustrator 30.8.1, SVG Export Plug-In . SVG Version: 2.1.4 Build 1)  -->
+  <defs>
+    <style>
+      .st0 {
+        isolation: isolate;
+      }
+
+      .st1 {
+        fill: #fafafa;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2">
+    <g class="st0">
+      <g class="st0">
+        <path class="st1" d="M8,22.8c0,2.8,2.2,4,10.8,4s9.2-.8,9.2-2.8-1.5-2.5-10-3c-11.4-.5-15.9-2.3-15.9-8.2s5.9-7.6,15.7-7.6,15.9,2.5,15.9,8.9h-6.7c0-2.9-2.9-3.6-9.9-3.6s-8.2.6-8.2,2.6,1.6,2.4,9.2,2.8c10.3.6,16.7,1.1,16.7,7.7s-6.6,8.4-16.3,8.4S1.2,30.4,1.2,22.8h6.7Z"/>
+        <path class="st1" d="M43.5,11v5.3h21v4.9h-21v5.3h21v5.4h-27.7V5.6h27.7v5.4h-21Z"/>
+      </g>
+      <g class="st0">
+        <path class="st1" d="M92.2,24l4.8,7.8h-7.9l-4.2-7h-10.9v7h-6.7V5.6h20.6c6,0,10,3.8,10,9.6s-2.2,7.4-5.7,8.8ZM74,19.2h12c2,0,5.2,0,5.2-3.9s-3.1-4-5.2-4h-12v7.9Z"/>
+      </g>
+      <g class="st0">
+        <path class="st1" d="M133.5,5.6l-13.5,26.2h-9.2l-13.5-26.2h7.6l10.5,21.2,10.5-21.2h7.6Z"/>
+      </g>
+      <g class="st0">
+        <path class="st1" d="M141.8,11v5.3h21v4.9h-21v5.3h21v5.4h-27.7V5.6h27.7v5.4h-21Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

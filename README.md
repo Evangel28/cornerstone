@@ -9,6 +9,7 @@ A copy of [cornerstoneaz.com](https://cornerstoneaz.com) taken from the live sit
 | Who We Are | `about.html` |
 | Adults | `adults.html` |
 | Kids | `kids.html` |
+| Get Connected / Ministries | `get-connected.html` |
 | Give | `give.html` |
 | Contact | `contact.html` |
 
